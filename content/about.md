@@ -19,7 +19,7 @@ Outside work, I run a personal home server on Proxmox VE — multiple containeri
 
 - GitHub: [github.com/suyons](https://github.com/suyons)
 - LinkedIn: [linkedin.com/in/suyons](https://linkedin.com/in/suyons)
-- Email: [suyons@pm.me](mailto:suyons@pm.me)
+- Email: [kim@zone.kim](mailto:kim@zone.kim)
 
 ---
 
